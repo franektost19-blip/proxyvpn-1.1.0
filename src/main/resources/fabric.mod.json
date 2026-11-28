@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "proxyvpn",
+  "version": "${version}",
+  "name": "ProxyVPN",
+  "description": "Łączy z serwerami Minecraft przez proxy SOCKS5. Panel (R-Shift), historia proxy, powiadomienia, komenda /vpn.",
+  "authors": ["ProxyVPN"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": [ "pl.proxyvpn.ProxyVpnMod" ] },
+  "mixins": [ "proxyvpn.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
